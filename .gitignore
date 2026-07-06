@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*~
+.DS_Store
+.env
+.env.*
+resume_ai/.streamlit/secrets.toml
+storage/temp/
+storage/reports/
