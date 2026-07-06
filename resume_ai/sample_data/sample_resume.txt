@@ -1,0 +1,32 @@
+Priya Nair
+priya.nair.dev@gmail.com | +91 98765 43210 | Bengaluru, India | linkedin.com/in/priyanair
+
+SUMMARY
+Backend engineer with 4 years of experience building and scaling REST APIs and data
+pipelines for consumer fintech products. Comfortable owning services end to end, from
+design through on-call. Looking to move into a role with more platform/infra ownership.
+
+EXPERIENCE
+
+Backend Engineer — Finlytics Pay, Bengaluru (Jan 2022 – Present)
+- Built and maintained payment reconciliation service handling 2M+ transactions/day
+- Worked on migrating monolith payment module into three separate microservices
+- Reduced API p95 latency from 800ms to 220ms by adding caching and query optimization
+- Wrote integration tests and helped increase backend test coverage
+- Participated in on-call rotation and incident response for payments infrastructure
+
+Software Engineer — CloudNest Technologies, Pune (Jul 2020 – Dec 2021)
+- Developed internal admin tools using Django and PostgreSQL
+- Helped build a notification service using Celery and Redis
+- Fixed bugs and handled support tickets from the customer success team
+
+SKILLS
+Python, Django, Flask, PostgreSQL, Redis, Docker, REST APIs, Git, Celery, basic AWS (EC2, S3),
+SQL, Unit Testing, Agile/Scrum
+
+EDUCATION
+B.Tech in Computer Science — Vishwakarma Institute of Technology, Pune (2016 – 2020)
+
+PROJECTS
+Expense Tracker API — Personal project, Flask + PostgreSQL, deployed on Heroku
+Open source contributor — Fixed two issues in a mid-size Django REST Framework plugin

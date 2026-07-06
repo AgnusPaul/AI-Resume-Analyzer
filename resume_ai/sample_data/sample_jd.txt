@@ -1,0 +1,37 @@
+Senior Backend Engineer — Platform Team
+Company: Northbeam Systems
+Location: Bengaluru (Hybrid) · Full-time
+
+About the role
+We're looking for a Senior Backend Engineer to join our Platform team, responsible for the
+core services that power every product at Northbeam. You'll own service architecture,
+mentor junior engineers, and drive our migration to a fully event-driven microservices
+architecture on Kubernetes.
+
+Responsibilities
+- Design and own backend services handling high-throughput, low-latency workloads
+- Lead migration from monolith to event-driven microservices
+- Set technical direction for the platform team's roadmap
+- Mentor mid-level and junior engineers on system design and code quality
+- Own service reliability: SLOs, on-call, incident response, postmortems
+- Collaborate with infra/DevOps on Kubernetes deployment and observability
+
+Requirements
+- 5+ years of backend engineering experience
+- Strong experience with Python or Go in production systems
+- Deep knowledge of distributed systems, message queues (Kafka preferred), and caching
+- Hands-on experience with Kubernetes and Docker in production
+- Experience with PostgreSQL or similar relational databases at scale
+- Strong understanding of system design and API design principles
+- Prior experience mentoring engineers or leading small technical initiatives
+- Experience with AWS or GCP infrastructure
+
+Nice to have
+- Experience with Kafka or similar event streaming platforms
+- Familiarity with Terraform or infrastructure-as-code
+- Experience with gRPC
+- Contributions to open source projects
+
+What we offer
+Competitive salary, ESOPs, health insurance for you and your family, learning budget,
+and a hybrid work setup with 2 days in office per week.

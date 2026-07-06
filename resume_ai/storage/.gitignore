@@ -1,0 +1,7 @@
+# Keep folder structure, ignore actual user data
+reports/*.json
+uploaded_resumes/*
+temp/*
+!reports/.gitkeep
+!uploaded_resumes/.gitkeep
+!temp/.gitkeep

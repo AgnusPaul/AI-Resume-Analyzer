@@ -1,0 +1,385 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap');
+
+:root {
+    --paper:        #e9e1cc;
+    --paper-card:    #faf6ea;
+    --paper-card-2:  #f2ecdb;
+    --ink:           #232a1f;
+    --ink-soft:      #6b6355;
+    --ink-faint:     #8f8874;
+    --rule:          #c9bd9c;
+    --rule-strong:   #a89a72;
+    --red:           #9c3a2e;
+    --red-soft:      #c65a44;
+    --green:         #3f5d3a;
+    --green-soft:    #4f7548;
+    --gold:          #96701c;
+    --gold-soft:     #b98d2e;
+    --navy:          #2d3f56;
+    --navy-soft:     #44607f;
+    --shadow:        rgba(40,30,10,0.22);
+}
+
+html, body, [class*="css"] { font-family: 'IBM Plex Sans', sans-serif; }
+
+.stApp {
+    background-color: var(--paper);
+    background-image:
+        radial-gradient(rgba(80,65,30,0.05) 1px, transparent 1px),
+        radial-gradient(rgba(80,65,30,0.035) 1px, transparent 1px);
+    background-size: 3px 3px, 7px 7px;
+    background-position: 0 0, 2px 3px;
+    color: var(--ink);
+}
+
+#MainMenu, footer, header { visibility: hidden; }
+.block-container { padding: 0 !important; max-width: 100% !important; }
+section[data-testid="stSidebar"] { display: none; }
+
+h1, h2, h3, h4 { font-family: 'Fraunces', serif; color: var(--ink); letter-spacing: -0.01em; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--paper); }
+::-webkit-scrollbar-thumb { background: var(--rule-strong); border-radius: 0; }
+
+/* ── Masthead ─────────────────────────────────────────────────────────── */
+.masthead {
+    padding: 1.6rem 3rem 0.9rem;
+    border-bottom: 3px double var(--ink);
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    background: var(--paper);
+    position: sticky;
+    top: 0;
+    z-index: 200;
+}
+.masthead-mark {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 1.55rem;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+}
+.masthead-mark .dot { color: var(--red); }
+.masthead-sub {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.66rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+}
+
+/* ── Folder-tab navigation ────────────────────────────────────────────── */
+.st-key-foldernav { background: var(--paper); padding: 0 2.5rem; }
+.st-key-foldernav [data-testid="stHorizontalBlock"] { gap: 0.35rem !important; align-items: flex-end; }
+
+.st-key-foldernav .stButton button {
+    background: var(--paper-card-2) !important;
+    color: var(--ink-soft) !important;
+    border: 1px solid var(--rule-strong) !important;
+    border-bottom: none !important;
+    border-radius: 8px 8px 0 0 !important;
+    clip-path: polygon(6% 0, 94% 0, 100% 100%, 0% 100%);
+    font-family: 'IBM Plex Mono', monospace !important;
+    font-size: 0.72rem !important;
+    letter-spacing: 0.05em !important;
+    text-transform: uppercase !important;
+    font-weight: 500 !important;
+    padding: 0.55rem 0.4rem 0.5rem !important;
+    box-shadow: none !important;
+    transform: translateY(3px);
+    transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease !important;
+}
+.st-key-foldernav .stButton button:hover {
+    color: var(--ink) !important;
+    background: var(--paper-card) !important;
+    transform: translateY(0px);
+}
+.st-key-foldernav .stButton button:active { transform: translateY(2px) !important; }
+
+.st-key-foldernav .navtab-active button {
+    background: var(--paper-card) !important;
+    color: var(--ink) !important;
+    font-weight: 600 !important;
+    border-color: var(--ink) !important;
+    border-bottom: none !important;
+    transform: translateY(0px);
+}
+
+.nav-shelf { border-bottom: 1px solid var(--ink); background: var(--paper-card); height: 2px; margin: 0 0 0; }
+
+/* ── Page sheet ───────────────────────────────────────────────────────── */
+.page-wrap {
+    padding: 2.75rem 3rem 4rem;
+    max-width: 1180px;
+    margin: 0 auto;
+    background: var(--paper-card);
+    min-height: 70vh;
+    border-left: 1px solid var(--rule);
+    border-right: 1px solid var(--rule);
+    box-shadow: 0 14px 34px -18px var(--shadow);
+}
+
+.eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--red);
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+}
+
+.field-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    font-weight: 600;
+}
+
+/* ── Section headings used throughout pages ──────────────────────────── */
+.section-head {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: var(--ink);
+    margin: 0 0 0.9rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+}
+.section-head .tag-no {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.68rem;
+    color: var(--ink-faint);
+    font-weight: 500;
+}
+
+/* ── Index cards (feature / info cards) ──────────────────────────────── */
+.index-card {
+    background: var(--paper-card);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    padding: 1.3rem 1.4rem;
+    position: relative;
+    box-shadow: 2px 3px 0 rgba(40,30,10,0.06);
+}
+.index-card::after {
+    content: "";
+    position: absolute; top: 0; right: 0;
+    width: 0; height: 0;
+    border-style: solid;
+    border-width: 0 16px 16px 0;
+    border-color: transparent var(--paper) transparent transparent;
+    filter: drop-shadow(-1px 1px 1px rgba(40,30,10,0.15));
+}
+.index-card-mark { font-family:'IBM Plex Mono', monospace; font-size:0.68rem; letter-spacing:0.1em; color: var(--red); font-weight:600; text-transform: uppercase; margin-bottom:0.55rem; }
+.index-card-title { font-family:'Fraunces', serif; font-weight:600; font-size:1.02rem; margin-bottom:0.35rem; color: var(--ink); }
+.index-card-body { font-size:0.85rem; color: var(--ink-soft); line-height:1.6; }
+
+/* ── Stamp badges (score verdicts) ───────────────────────────────────── */
+.stamp-wrap { text-align: center; padding: 0.4rem 0 0.2rem; }
+.stamp {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 92px; height: 92px;
+    border-radius: 50%;
+    border: 3px solid currentColor;
+    outline: 1px solid currentColor;
+    outline-offset: -6px;
+    transform: rotate(-6deg);
+    font-family: 'IBM Plex Mono', monospace;
+    background: transparent;
+    mix-blend-mode: multiply;
+}
+.stamp .stamp-num { font-size: 1.55rem; font-weight: 700; line-height: 1; }
+.stamp .stamp-word { font-size: 0.58rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; margin-top: 2px; }
+.stamp-a { color: var(--green); }
+.stamp-b { color: var(--navy); }
+.stamp-c { color: var(--gold); }
+.stamp-d { color: var(--red); }
+.stamp-label { font-family:'IBM Plex Mono',monospace; font-size:0.68rem; letter-spacing:0.08em; text-transform:uppercase; color: var(--ink-soft); margin-top:0.5rem; }
+
+/* ── Skill / keyword tags ─────────────────────────────────────────────── */
+.tag {
+    display: inline-block;
+    padding: 0.18rem 0.55rem;
+    margin: 0.15rem 0.25rem 0.15rem 0;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.74rem;
+    border-radius: 2px;
+}
+.tag-match { background: linear-gradient(180deg, transparent 60%, rgba(180,200,120,0.55) 60%); color: var(--green); font-weight: 600; }
+.tag-missing { color: var(--red); border-bottom: 1.5px dashed var(--red); text-decoration: line-through; text-decoration-color: rgba(156,58,46,0.5); }
+.tag-bonus { color: var(--navy); font-weight: 600; }
+.tag-bonus::before { content: "★ "; }
+
+/* ── Callouts (ink notes in the margin) ──────────────────────────────── */
+.callout { border-left: 3px solid var(--ink); background: var(--paper-card-2); padding: 0.85rem 1.1rem; border-radius: 0 3px 3px 0; }
+.callout-good { border-color: var(--green); }
+.callout-bad  { border-color: var(--red); }
+.callout-info { border-color: var(--navy); }
+.callout-warn { border-color: var(--gold); }
+.callout-title { font-family:'IBM Plex Mono',monospace; font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; font-weight:700; margin-bottom:0.3rem; }
+.callout-good .callout-title { color: var(--green); }
+.callout-bad .callout-title { color: var(--red); }
+.callout-info .callout-title { color: var(--navy); }
+.callout-warn .callout-title { color: var(--gold); }
+.callout-body { font-size:0.92rem; color: var(--ink); line-height:1.6; }
+
+/* ── Priority chips ───────────────────────────────────────────────────── */
+.priority-row { display:flex; gap:0.9rem; align-items:flex-start; padding:0.7rem 0.9rem; margin-bottom:0.5rem; background: var(--paper-card-2); border-left: 3px solid var(--rule-strong); }
+.priority-row.high { border-left-color: var(--red); }
+.priority-row.medium { border-left-color: var(--gold); }
+.priority-row.low { border-left-color: var(--ink-faint); }
+.priority-chip { font-family:'IBM Plex Mono',monospace; font-size:0.62rem; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; padding:0.15rem 0.45rem; border:1px solid currentColor; white-space:nowrap; margin-top:2px; }
+.priority-row.high .priority-chip { color: var(--red); }
+.priority-row.medium .priority-chip { color: var(--gold); }
+.priority-row.low .priority-chip { color: var(--ink-faint); }
+
+/* ── Stitched divider ─────────────────────────────────────────────────── */
+.stitch { border: none; border-top: 1px dashed var(--rule-strong); margin: 2rem 0; }
+
+/* ── Letter sheet (cover letter) ─────────────────────────────────────── */
+.letter-sheet {
+    background: var(--paper-card);
+    border: 1px solid var(--rule);
+    box-shadow: 3px 4px 0 rgba(40,30,10,0.07);
+    padding: 2.2rem 2.4rem;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.86rem;
+    color: var(--ink);
+    line-height: 1.85;
+    white-space: pre-wrap;
+}
+
+/* ── Streamlit widget overrides ───────────────────────────────────────── */
+.stTextArea textarea, .stTextInput input {
+    background: var(--paper-card) !important;
+    border: 1px solid var(--rule-strong) !important;
+    border-radius: 2px !important;
+    color: var(--ink) !important;
+    font-family: 'IBM Plex Sans', sans-serif !important;
+}
+.stTextArea textarea:focus, .stTextInput input:focus {
+    border-color: var(--ink) !important;
+    box-shadow: 0 0 0 1px var(--ink) !important;
+}
+.stTextArea textarea::placeholder, .stTextInput input::placeholder { color: var(--ink-faint) !important; opacity: 1 !important; }
+
+/* Default (non-nav) buttons — ink stamp press */
+.stButton button {
+    background: var(--ink) !important;
+    color: var(--paper-card) !important;
+    border: none !important;
+    border-radius: 2px !important;
+    font-family: 'IBM Plex Mono', monospace !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.04em !important;
+    text-transform: uppercase !important;
+    font-size: 0.78rem !important;
+    padding: 0.65rem 1.4rem !important;
+    box-shadow: 3px 3px 0 var(--red) !important;
+    transition: transform 0.08s ease, box-shadow 0.08s ease !important;
+}
+.stButton button:hover { color: var(--paper-card) !important; }
+.stButton button:active {
+    transform: translate(3px, 3px) !important;
+    box-shadow: 0 0 0 var(--red) !important;
+}
+
+/* Download buttons — secondary outline */
+.stDownloadButton button {
+    background: var(--paper-card) !important;
+    color: var(--ink) !important;
+    border: 1.5px solid var(--ink) !important;
+    border-radius: 2px !important;
+    font-family: 'IBM Plex Mono', monospace !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.03em !important;
+    text-transform: uppercase !important;
+    font-size: 0.74rem !important;
+    box-shadow: none !important;
+}
+.stDownloadButton button:hover { background: var(--ink) !important; color: var(--paper-card) !important; }
+
+/* Progress bars — ink gauge */
+.stProgress > div > div { background: var(--ink) !important; border-radius: 0 !important; }
+.stProgress > div { background: var(--rule) !important; border-radius: 0 !important; height: 6px !important; }
+
+/* Metric */
+[data-testid="stMetric"] {
+    background: var(--paper-card-2);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    padding: 0.9rem 1rem;
+}
+[data-testid="stMetricLabel"] { font-family: 'IBM Plex Mono', monospace !important; text-transform: uppercase; font-size: 0.68rem !important; letter-spacing: 0.08em; color: var(--ink-soft) !important; }
+[data-testid="stMetricValue"] { font-family: 'Fraunces', serif !important; color: var(--ink) !important; }
+
+/* Tabs (upload/paste, question categories) */
+.stTabs [data-baseweb="tab-list"] { background: transparent; border-bottom: 1px solid var(--rule-strong); gap: 1.2rem; }
+.stTabs [data-baseweb="tab"] {
+    color: var(--ink-soft) !important;
+    font-family: 'IBM Plex Mono', monospace !important;
+    font-size: 0.72rem !important;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-weight: 600 !important;
+    padding: 0.4rem 0 !important;
+}
+.stTabs [aria-selected="true"] { color: var(--ink) !important; border-bottom-color: var(--red) !important; }
+.stTabs [data-baseweb="tab-highlight"] { background-color: var(--red) !important; }
+
+/* Expander — folded card */
+.streamlit-expanderHeader, [data-testid="stExpander"] summary {
+    background: var(--paper-card-2) !important;
+    border: 1px solid var(--rule) !important;
+    border-radius: 2px !important;
+    color: var(--ink) !important;
+    font-family: 'IBM Plex Sans', sans-serif !important;
+    font-weight: 500 !important;
+}
+[data-testid="stExpander"] { border: none !important; }
+
+/* Selectbox / select_slider */
+.stSelectbox div[data-baseweb="select"] > div {
+    background: var(--paper-card) !important;
+    border-color: var(--rule-strong) !important;
+    border-radius: 2px !important;
+    color: var(--ink) !important;
+}
+[data-testid="stSelectSlider"] [role="slider"] { background: var(--ink) !important; }
+.stSlider [data-baseweb="slider"] div[role="slider"] { background: var(--ink) !important; border-color: var(--ink) !important; }
+.stSlider [data-baseweb="thumb-value"] { color: var(--ink) !important; }
+
+/* File uploader — evidence intake tray */
+[data-testid="stFileUploader"] {
+    background: var(--paper-card-2) !important;
+    border: 1.5px dashed var(--red-soft) !important;
+    border-radius: 2px !important;
+}
+[data-testid="stFileUploaderDropzoneInstructions"] div { color: var(--ink-soft) !important; }
+
+/* Divider */
+hr { border-color: var(--rule) !important; }
+
+/* Alerts */
+.stSuccess { background: var(--paper-card-2) !important; border: 1px solid var(--green) !important; border-left: 3px solid var(--green) !important; border-radius: 2px !important; color: var(--green) !important; }
+.stInfo { background: var(--paper-card-2) !important; border: 1px solid var(--navy) !important; border-left: 3px solid var(--navy) !important; border-radius: 2px !important; color: var(--navy) !important; }
+.stWarning { background: var(--paper-card-2) !important; border: 1px solid var(--gold) !important; border-left: 3px solid var(--gold) !important; border-radius: 2px !important; color: var(--gold) !important; }
+.stError { background: var(--paper-card-2) !important; border: 1px solid var(--red) !important; border-left: 3px solid var(--red) !important; border-radius: 2px !important; color: var(--red) !important; }
+
+@media (max-width: 768px) {
+    .masthead, .st-key-foldernav { padding-left: 1.2rem; padding-right: 1.2rem; }
+    .page-wrap { padding: 1.75rem 1.2rem 3rem; border-left: none; border-right: none; }
+}
